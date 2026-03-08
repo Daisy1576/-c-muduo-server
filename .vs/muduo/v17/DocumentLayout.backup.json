@@ -1,0 +1,51 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\vs\\projiect\\muduo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3F1DC3-828E-4C7F-BF05-69E609B17956}|muduo.vcxproj|D:\\vs\\projiect\\muduo\\server.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FE3F1DC3-828E-4C7F-BF05-69E609B17956}|muduo.vcxproj|solutionrelative:server.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE3F1DC3-828E-4C7F-BF05-69E609B17956}|muduo.vcxproj|C:\\USERS\\PC\\APPDATA\\LOCAL\\MICROSOFT\\LINUX\\HEADERCACHE\\1.0\\-1735311630\\USR\\INCLUDE\\MUDUO\\NET\\TCPSERVER.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TcpServer.h",
+              "DocumentMoniker": "C:\\Users\\PC\\AppData\\Local\\Microsoft\\Linux\\HeaderCache\\1.0\\-1735311630\\usr\\include\\muduo\\net\\TcpServer.h",
+              "ToolTip": "C:\\Users\\PC\\AppData\\Local\\Microsoft\\Linux\\HeaderCache\\1.0\\-1735311630\\usr\\include\\muduo\\net\\TcpServer.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-03-08T13:11:48.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "server.cpp",
+              "DocumentMoniker": "D:\\vs\\projiect\\muduo\\server.cpp",
+              "RelativeDocumentMoniker": "server.cpp",
+              "ToolTip": "D:\\vs\\projiect\\muduo\\server.cpp*",
+              "RelativeToolTip": "server.cpp*",
+              "ViewState": "AgIAADgAAAAAAAAAAAAUwEYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-08T13:08:31.334Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
